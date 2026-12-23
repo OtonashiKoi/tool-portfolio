@@ -14,7 +14,6 @@
 
 | 專案 | 功能 | 技術與啟動方式 |
 |---|---|---|
-| [KOISHOGI 教材棋盤](https://github.com/OtonashiKoi/koishogi-board-editor) | KIF 讀取、擺盤、標記及教材圖片匯出 | JavaScript；開啟 `index.html` |
 | [La Maison 歐式輪盤](https://github.com/OtonashiKoi/european-roulette) | 虛擬遊戲籌碼、完整注型與派彩引擎 | JavaScript；`npm start` |
 | [WebSocket 多人連線原型](https://github.com/OtonashiKoi/websocket-multiplayer-demo) | 多人加入、移動同步、離線通知 | Node.js / Express / WebSocket；`npm install`、`npm start` |
 
